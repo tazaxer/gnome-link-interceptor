@@ -43,10 +43,3 @@ This restores your original browser, removes the desktop entry, icon, and GNOME 
 3. When the toggle is **on**, `xdg-settings` points `x-scheme-handler/http` and `https` at `link-catcher.desktop`.
 4. Any URL click runs `link-catcher`, which pipes the URL to `wl-copy` and fires a `notify-send` notification.
 5. When toggled **off** (or on extension disable), your original browser is restored from `~/.config/link-catcher/original-browser.txt`.
-
-## Manual Publishing to extensions.gnome.org
-
-1. Go to https://extensions.gnome.org/upload/
-2. Pack the extension: `gnome-extensions pack link-interceptor@tazaxer.github.io --out-dir=.`
-3. Upload the generated `.shell-extension.zip`
-4. Fill in the description, screenshots, and select compatible GNOME Shell versions
