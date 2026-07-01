@@ -124,8 +124,8 @@ function setDefaultBrowser(target, callback) {
 
 const LinkInterceptorToggle = GObject.registerClass(
 class LinkInterceptorToggle extends QuickSettings.QuickToggle {
-    _init() {
-        super._init({
+    constructor() {
+        super({
             title: 'Link Interceptor',
             // Icon installed to hicolor theme by install.sh:
             // ~/.local/share/icons/hicolor/scalable/actions/link-interceptor-symbolic.svg
@@ -175,8 +175,8 @@ class LinkInterceptorToggle extends QuickSettings.QuickToggle {
 
 const LinkInterceptorIndicator = GObject.registerClass(
 class LinkInterceptorIndicator extends QuickSettings.SystemIndicator {
-    _init() {
-        super._init();
+    constructor() {
+        super();
         this._indicator = this._addIndicator();
         // Same custom icon name — shows in the top bar when active.
         this._indicator.icon_name = 'link-interceptor-symbolic';
