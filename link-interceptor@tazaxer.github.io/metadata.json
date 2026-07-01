@@ -1,0 +1,10 @@
+{
+  "name": "Link Interceptor",
+  "description": "Adds a Quick Settings toggle that intercepts clicked links, copying the URL to the clipboard instead of opening a browser. Useful for remote desktop sessions, VMs, and clipboard workflows.",
+  "uuid": "link-interceptor@tazaxer.github.io",
+  "version": 1,
+  "shell-version": ["50"],
+  "url": "https://github.com/tazaxer/gnome-link-interceptor",
+  "settings-schema": "",
+  "gettext-domain": ""
+}
