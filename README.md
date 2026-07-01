@@ -1,6 +1,7 @@
 # Link Interceptor — GNOME Shell Extension
-
-A Quick Settings toggle that intercepts clicked links, copying the URL to the clipboard instead of opening a browser. Perfect for remote desktop sessions, VMs, and any workflow where you want to handle URLs manually.
+> [IMPORTANT]
+> **Attention:** This extension is **FULLY** vibe-coded.
+A Quick Settings toggle that intercepts clicked links, copying the URL to the clipboard instead of opening a browser. Feel free to review the code yourself before installing to your system.
 
 ## Features
 
@@ -49,7 +50,3 @@ This restores your original browser, removes the desktop entry, icon, and GNOME 
 2. Pack the extension: `gnome-extensions pack link-interceptor@tazaxer.github.io --out-dir=.`
 3. Upload the generated `.shell-extension.zip`
 4. Fill in the description, screenshots, and select compatible GNOME Shell versions
-
-## License
-
-MIT
